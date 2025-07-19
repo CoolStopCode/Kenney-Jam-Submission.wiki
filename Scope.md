@@ -1,0 +1,1 @@
+A game where every motion you make makes your power run low, you must get back to your charging station before you run out of power. Collect resources, fight other resource gatherers to increase your score.
